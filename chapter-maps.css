@@ -1,0 +1,100 @@
+/* One chapter-wide concept map. Responsive HTML preserves readable text and
+   semantic hierarchy; the connectors reflow with the branches on small screens. */
+.chapter-map {
+  --km-line:#9cafa3;
+  --km-ink:#26332f;
+  --km-green:#496b5e;
+  --km-bg:#f7f9f5;
+  --km-card:#fffefa;
+  margin:0 0 24px;
+  padding:clamp(12px,2.1vw,20px);
+  border:1px solid #cdd8ce;
+  border-radius:12px;
+  background:var(--km-bg);
+  min-width:0;
+  container-type:inline-size;
+  container-name:chapter-map;
+}
+.km-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  flex-wrap:wrap;
+  gap:8px 16px;
+  margin:0 0 14px;
+}
+.km-header h3 {font-size:18px;line-height:1.4;margin:0;color:var(--km-ink)}
+.km-legend {display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:13px;line-height:1.45;color:#53645b;}
+.km-legend .km-priority {margin:0}
+.km-root {padding:16px 18px;border-radius:10px;background:#496b5e;color:#fff;text-align:center;}
+.km-root h4 {margin:0 0 4px;font-size:19px;line-height:1.4}
+.km-root p {margin:0;font-size:15px;line-height:1.55;color:#f7faf6}
+.km-stage {min-width:0}
+.km-relation {
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:0; color:#385748;font-size:14px;font-weight:650;line-height:1.4;
+}
+.km-relation::before {content:"";height:11px;width:1.5px;background:var(--km-line)}
+.km-relation::after {content:"";height:13px;width:10px;margin-top:2px;background:var(--km-green);clip-path:polygon(43% 0,57% 0,57% 68%,100% 68%,50% 100%,0 68%,43% 68%)}
+.km-relation span {max-width:98%;padding:2px 4px;overflow-wrap:anywhere}
+.km-grid {
+  position:relative;display:grid;grid-template-columns:repeat(var(--km-cols),minmax(0,1fr));align-items:stretch;
+  gap:10px;margin:0;padding-top:9px;min-width:0
+}
+.km-grid[data-cols="2"]::before,.km-grid[data-cols="3"]::before {
+  content:"";position:absolute;top:0;height:1.5px;background:var(--km-line);
+  left:calc(100% / var(--km-cols) / 2);right:calc(100% / var(--km-cols) / 2);
+}
+.km-node {
+  min-width:0;position:relative;padding:12px 11px;border:1px solid #c7d3c9;
+  border-radius:9px;background:var(--km-card);color:var(--km-ink);
+  overflow-wrap:anywhere;
+}
+.km-node::before {content:"";position:absolute;top:-10px;height:9px;left:calc(50% - 1px);width:1.5px;background:var(--km-line)}
+.km-grid[data-cols="1"] {padding-top:0}
+.km-grid[data-cols="1"] .km-node::before {display:none}
+.km-node.km-key {border-color:#b9914e;border-top:3px solid #b9914e}
+.km-node.km-low {border-style:dashed}
+.km-node-head {display:flex;align-items:flex-start;flex-wrap:wrap;gap:4px 8px;margin-bottom:3px}
+.km-node h5 {margin:0;font-size:17px;font-weight:700;line-height:1.35;flex:1;min-width:0;}
+.km-question {font-size:14px;font-weight:650;line-height:1.45;color:#496b5e;margin:4px 0 8px;padding-bottom:7px;border-bottom:1px solid #e0e6df}
+.km-priority {display:inline-block;white-space:nowrap;font-size:12px;padding:1px 6px;border-radius:4px;font-weight:700;line-height:1.5;}
+.km-priority[data-priority="重点"] {background:#f2e5c8;color:#694c19}
+.km-priority[data-priority="了解"] {background:#e8ede8;color:#505e56}
+.km-priority[data-priority="理解"] {background:#e4eee8;color:#315946}
+.km-points {list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.km-points li {position:relative;padding-left:11px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.km-points li::before {content:"";position:absolute;top:.66em;left:0;width:4px;height:4px;border-radius:50%;background:#7b9082}
+.km-subgrid {display:grid;gap:7px;margin-top:9px;}
+.km-subgrid:first-child {margin-top:0}
+.km-subnode {position:relative;border-left:2px solid #9cae9f;border-radius:3px 7px 7px 3px;padding:8px 9px;background:#f0f4ee;min-width:0}
+.km-subnode.km-key {border-left:3px solid #b9914e;background:#f8f2e5}
+.km-subnode h6 {display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:15px;line-height:1.35;color:var(--km-ink);margin:0 0 3px;}
+.km-subnode p {margin:0;font-size:15px;line-height:1.5}
+.km-result {padding:12px 14px;border:1px solid #b6c9ba;border-radius:9px;background:#e5eee6;color:#253d30;font-size:15px;line-height:1.55}
+.km-result b {font-weight:700}
+.km-source {margin:13px 0 0;font-size:13px;line-height:1.5;color:#53645b}
+.guide-local-title {font-size:17px;line-height:1.4;margin:20px 0 12px;color:#344b3e}
+@container chapter-map (max-width: 580px) {
+  .km-header {margin-bottom:12px}
+  .km-root {padding:14px 12px}
+  .km-root h4 {font-size:18px}
+  .km-grid[data-cols="2"],.km-grid[data-cols="3"] {
+    display:grid;grid-template-columns:minmax(0,1fr);gap:9px;
+    margin-left:9px;padding:0 0 0 13px;border-left:1.5px solid var(--km-line);
+  }
+  .km-grid[data-cols="2"]::before,.km-grid[data-cols="3"]::before {display:none}
+  .km-grid[data-cols="2"] .km-node::before,.km-grid[data-cols="3"] .km-node::before {
+    top:21px;left:-14px;width:13px;height:1.5px;
+  }
+  .km-node {padding:13px}
+  .km-points li,.km-subnode p {font-size:15.5px}
+  .km-question {font-size:14.5px}
+}
+/* Browsers without container queries still have a legible mobile layout. */
+@supports not (container-type:inline-size) {
+  @media(max-width:800px){
+    .km-grid {grid-template-columns:minmax(0,1fr);padding-top:0}
+    .km-grid::before,.km-node::before {display:none}
+  }
+}

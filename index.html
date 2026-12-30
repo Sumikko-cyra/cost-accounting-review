@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f4ef"><title>成本会计｜考前复习</title><style>
+:root{--bg:#f5f4ef;--paper:#fffefa;--ink:#26332f;--muted:#697670;--line:#d9ded8;--green:#496b5e;--green2:#e8efea;--red:#9b5147;--redbg:#f7eae7;--gold:#8a7040;--goldbg:#f3eedf;--radius:14px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select{font:inherit}button{cursor:pointer}a{color:var(--green)}.shell{max-width:1100px;margin:auto;padding:22px 22px 80px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}.brand{font-size:20px;font-weight:700;letter-spacing:.02em}.sub{color:var(--muted);font-size:13px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 22px}.tab,.btn{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:9px 14px}.tab.active,.btn.primary{background:var(--green);border-color:var(--green);color:white}.btn:disabled{opacity:.45;cursor:not-allowed}.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px}.side,.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius)}.side{padding:16px;height:max-content;position:sticky;top:12px}.side h3{font-size:14px;margin:0 0 10px}.chapter{display:block;width:100%;text-align:left;border:0;background:transparent;padding:9px 10px;border-radius:8px;color:var(--ink);font-size:14px}.chapter.active{background:var(--green2);color:var(--green);font-weight:650}.panel{padding:24px;min-height:450px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stat{background:#f1f2ed;border-radius:10px;padding:12px}.stat b{font-size:22px;display:block}.stat span{font-size:12px;color:var(--muted)}.muted{color:var(--muted)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.space{justify-content:space-between}.progress{height:7px;background:#e8eae4;border-radius:10px;overflow:hidden;margin:12px 0}.progress>i{display:block;height:100%;background:var(--green);width:0}.qmeta{font-size:13px;color:var(--muted);margin-bottom:12px}.qtitle{font-size:20px;line-height:1.5;margin:0 0 20px}.options{display:grid;gap:9px}.option{width:100%;text-align:left;padding:13px 14px;border:1px solid var(--line);background:#fff;border-radius:10px;color:var(--ink);display:flex;gap:10px;align-items:flex-start}.option.selected{border-color:var(--green);background:var(--green2)}.option.correct{border-color:#6b927e;background:#edf4ef}.option.wrong{border-color:#c17b70;background:var(--redbg)}.letter{width:24px;height:24px;border-radius:7px;background:#eef0eb;display:inline-grid;place-items:center;font-size:12px;flex:none}.feedback{margin-top:18px;padding:16px;border-radius:10px;background:#f1f3ee;border:1px solid var(--line)}.feedback.bad{background:var(--redbg);border-color:#e7c7c0}.feedback h4{margin:0 0 6px}.feedback p{margin:6px 0}.small{font-size:13px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.section-title{font-size:24px;margin:0 0 5px}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}.tile h4{margin:0 0 4px}.bar{height:6px;border-radius:10px;background:#e8eae4;margin-top:9px;overflow:hidden}.bar i{display:block;height:100%;background:#829c8e}.map{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fbfbf7}.mapstep{display:flex;align-items:center;gap:9px;margin:9px 0}.dot{width:10px;height:10px;border-radius:50%;background:var(--green);flex:none}.maparrow{margin-left:3px;color:#9aa49e}.footer{font-size:12px;color:var(--muted);margin-top:20px}.select{border:1px solid var(--line);border-radius:9px;background:#fff;padding:9px 12px;color:var(--ink)}.hidden{display:none!important}.tag{font-size:12px;padding:3px 8px;border-radius:20px;background:var(--goldbg);color:var(--gold)}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#25352e;color:white;padding:10px 16px;border-radius:10px;opacity:0;transition:.2s;pointer-events:none}.toast.show{opacity:1}.answer-input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit}.navbuttons{display:flex;gap:8px;align-items:center}
+.filter-summary{margin-top:14px;padding:11px;border:1px solid var(--line);border-radius:9px;background:#f1f3ee;font-size:14px}.filter-summary b{display:block}.filter-actions{display:grid;gap:8px;margin-top:12px}.filter-actions .btn{min-height:44px}.filter-reset{margin-top:10px;width:100%}.practice-scope{margin:0 0 12px;color:var(--green);font-size:14px;line-height:1.5}.chapter{min-height:42px}.select{min-height:44px}
+@media(max-width:760px){.shell{padding:14px 12px 70px}.layout{grid-template-columns:minmax(0,1fr);min-width:0}.side{position:static;padding:12px;min-width:0;max-width:100%;overflow:hidden}.side #chapterList,.side #practiceChapterList{display:flex;overflow-x:auto;gap:5px;max-width:100%;min-width:0}.chapter{white-space:nowrap;width:auto;flex:none}.side h3{display:none}.panel{padding:17px;min-height:420px;min-width:0;max-width:100%;overflow:hidden}.qtitle{font-size:18px}.stats{gap:7px}.stat{padding:9px}.stat b{font-size:19px}.grid2{grid-template-columns:1fr}.top{margin-bottom:14px}.brand{font-size:18px}}
+/* Chapter review */
+.guide-nav .chapter{white-space:normal;min-height:42px}.guide-nav .chapter.active{box-shadow:inset 3px 0 var(--green)}
+.guide-nav .calc-link{border-top:1px solid var(--line);margin-top:8px;padding-top:12px}
+.guide-tile{border:1px solid var(--line);border-radius:10px;background:#fff;text-align:left;color:var(--ink);padding:15px;display:block;width:100%;cursor:pointer}
+.guide-tile:hover,.guide-tile:focus-visible{border-color:var(--green);background:var(--green2)}
+.guide-tile h4{margin:0 0 4px;font-size:17px}
+.guide-tile p{margin:0;color:var(--muted);font-size:14px}
+.guide-title{font-size:clamp(24px,4vw,32px);line-height:1.35;margin:0 0 12px;overflow-wrap:anywhere}
+.guide-kicker{font-size:14px;color:var(--green);font-weight:650;margin:0 0 5px}
+.guide-intro{font-size:16px;margin:0 0 18px;color:var(--ink)}
+.exam-note{border:1px solid #d8cbab;border-left:4px solid #ad8a45;background:#f7f1e2;border-radius:8px;padding:14px 16px;margin:20px 0}
+.exam-note h3{font-size:16px;color:#755a24;margin:0 0 8px}
+.exam-note ul{padding-left:20px;margin:0}.exam-note li{margin:4px 0}
+.guide-section{margin-top:32px;scroll-margin-top:18px}
+.guide-section>h2{font-size:21px;margin:0 0 13px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.guide-jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.guide-jump a{display:inline-flex;align-items:center;min-height:40px;border:1px solid var(--line);border-radius:8px;text-decoration:none;padding:6px 10px;font-size:14px;font-weight:550;color:var(--green)}
+.guide-diagrams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;align-items:start}
+.guide-diagram{margin:0;border:1px solid var(--line);border-radius:10px;padding:14px;background:#f9faf6}
+.guide-diagram h3{margin:0 0 10px;font-size:16px;line-height:1.35}
+.guide-diagram img{display:block;width:100%;max-width:380px;height:auto;margin:auto;border-radius:8px}
+.guide-diagram figcaption{font-size:13px;color:#55665d;line-height:1.5;margin:10px 0 0}
+
+.guide-block{padding:0 0 17px;margin:0 0 17px;border-bottom:1px solid var(--line)}
+.guide-block:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.guide-block h3,.guide-matrix h3{font-size:18px;line-height:1.4;margin:0 0 8px}
+.guide-block p{margin:0 0 5px;font-size:16px}.guide-source{color:#59685f;font-size:13px;line-height:1.5;margin:6px 0 0}
+.guide-matrix{margin:0 0 24px}.guide-matrix:last-child{margin-bottom:0}
+.guide-table-wrap{max-width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.guide-table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
+.guide-table th{text-align:left;background:#e7eee8;color:var(--ink);font-weight:650}
+.guide-table th,.guide-table td{padding:12px 10px;vertical-align:top;border-bottom:1px solid var(--line);border-right:1px solid var(--line);overflow-wrap:anywhere}
+.guide-table td:first-child{font-weight:650;color:var(--green);min-width:84px}
+.guide-table tr:last-child td{border-bottom:0}.guide-table tr td:last-child,.guide-table tr th:last-child{border-right:0}
+.guide-table tbody tr:nth-child(even){background:#f8f9f5}
+.recall-check{display:flex;align-items:flex-start;gap:10px;min-height:48px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.recall-check input{flex:none;margin:3px 0 0;width:20px;height:20px;accent-color:var(--green)}
+.recall-check:has(input:checked) span{color:var(--green)}.recall-check:last-child{border-bottom:none}
+.guide-foot{margin-top:22px;border-top:1px solid var(--line);padding-top:15px}
+.calculation-topics{margin:12px 0;padding-left:22px}.calculation-topics li{margin:8px 0}
+.guide-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.guide-buttons .btn{flex:1;min-width:110px;min-height:44px}
+#guideScroll:focus{outline:none}
+@media(max-width:760px){
+  .guide-nav #guideChapterList{display:flex;gap:5px;overflow-x:auto;max-width:100%;padding-bottom:4px}
+  .guide-nav .chapter{white-space:nowrap;width:auto;flex:none}
+  .guide-nav .calc-link{border-top:0;border-left:1px solid var(--line);margin-top:0;padding-top:9px}
+  .guide-nav .chapter.active{box-shadow:none}
+  .guide-section{margin-top:27px}.guide-diagrams{grid-template-columns:minmax(0,1fr)}
+  .guide-table-wrap{overflow:visible;border:0;border-radius:0}
+  .guide-table,.guide-table tbody,.guide-table tr,.guide-table td{display:block;width:100%}
+  .guide-table thead{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}
+  .guide-table tbody tr{border:1px solid var(--line);border-radius:9px;margin:0 0 10px;background:#fff!important}
+  .guide-table td{border-right:0;padding:10px 12px;min-width:0!important;border-bottom:0;font-size:15px}
+  .guide-table td:first-child{background:#e7eee8;border-radius:8px 8px 0 0;font-size:16px}
+  .guide-table td:not(:first-child)::before{content:attr(data-label);display:block;font-size:13px;font-weight:650;margin-bottom:3px;color:#54645a}
+  .guide-table td:not(:first-child)+td{border-top:1px solid var(--line)}
+  .guide-table td:first-child+td{border-top:0}.guide-jump a{min-height:44px}
+}
+
+.priority{font-size:13px;margin:8px 0 0;color:var(--muted)}.priority-high{color:#755a24;font-weight:650}.analysis-title{margin-top:16px!important}.option-reviews{list-style:none;margin:10px 0;padding:0;display:grid;gap:10px}.option-review{padding:12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);border-left:4px solid #b7b9ae}.option-review.valid{border-left-color:#5e846e}.option-review .row{align-items:flex-start}.option-review b{font-size:15px;overflow-wrap:anywhere;flex:1;min-width:120px}.option-review p{font-size:15px;line-height:1.6;margin:6px 0 0}.option-status{font-size:13px;color:var(--muted);font-weight:600}.option-review.valid .option-status{color:var(--green)}.option-review.invalid .option-status{color:var(--red)}.option:disabled{cursor:default;opacity:1}.feedback{overflow-wrap:anywhere}
+</style><link rel="stylesheet" href="chapter-maps.css"></head><body><div class="shell"><header class="top"><div><div class="brand">成本会计 <span class="muted">/ 考前复习</span></div><div class="sub">主动回忆 · 概念辨析 · 知识结构</div></div><div class="row"><button class="btn" id="resetBtn">清空记录</button></div></header><nav class="tabs"><button class="tab active" data-view="home">总览</button><button class="tab" data-view="practice">开始练习</button><button class="tab" data-view="wrong">错题本</button><button class="tab" data-view="map">知识地图与复习</button></nav><div id="homeView" class="layout"><aside class="side"><h3>章节目录</h3><div id="chapterList"></div></aside><main class="panel"><h1 class="section-title">复习进度</h1><p class="muted">按考试重点分配题量，以理解、辨析和情境为主，含轻量计算。完整计算大题继续使用教材习题。</p><div class="stats"><div class="stat"><b id="doneCount">0</b><span>已作答</span></div><div class="stat"><b id="accuracy">—</b><span>累计正确率</span></div><div class="stat"><b id="wrongCount">0</b><span>待复习错题</span></div></div><div class="progress"><i id="overallBar"></i></div><p class="small muted" id="overallText">尚未开始</p><p class="small muted hidden" id="legacyNote"></p><p class="small muted" id="weakTopics"></p><h3>按章节练习</h3><div class="grid2" id="chapterTiles"></div><div class="actions"><button class="btn primary" id="startRandom">全书随机练习</button><button class="btn" id="startAll">按全书顺序练习</button><button class="btn" id="resumeBtn">继续上次练习</button></div><p class="footer">学习记录保存在当前浏览器本地。若清除浏览器网站数据，记录也会被清除。</p></main></div><div id="practiceView" class="layout hidden"><aside class="side"><h3>练习范围</h3><div id="practiceChapterList"></div><hr style="border:0;border-top:1px solid var(--line);margin:14px 0"><label class="small muted" for="typeFilter">题型</label><select id="typeFilter" class="select" style="width:100%;margin-top:6px"><option value="all">全部题型</option><option value="boolean">判断题</option><option value="single">单项选择</option><option value="multiple">多项选择</option></select><label class="small muted" for="topicFilter" style="display:block;margin-top:12px">知识点</label><select id="topicFilter" class="select" style="width:100%;margin-top:6px"><option value="all">全部知识点</option></select><div class="filter-summary" aria-live="polite"><b id="matchCount">匹配 0 道题</b><span id="filterHint">更改条件后自动更新题目</span></div><div class="filter-actions"><button class="btn primary" id="applyFilters">重新开始本组</button><button class="btn" id="randomMode">按筛选随机抽题（最多20道）</button><button class="btn" id="clearFilters">清除筛选</button></div></aside><main class="panel"><p class="practice-scope" id="practiceScope" aria-live="polite"></p><div class="row space"><div class="qmeta" id="questionMeta">准备开始</div><div class="tag" id="questionType">未开始</div></div><div class="progress"><i id="sessionBar"></i></div><div id="questionArea"><h2 class="qtitle">选择一个章节，或从总览开始全书练习。</h2><p class="muted">每题提交后才显示解题思路、各选项解析与资料来源。</p></div><div class="actions" id="questionActions"></div></main></div><div id="wrongView" class="hidden"><main class="panel"><div class="row space"><div><h1 class="section-title">错题本</h1><p class="muted">答错的题目会自动收集；重新答对后从待复习错题本移除。</p></div><button class="btn primary" id="practiceWrong">重新练习错题</button></div><div id="wrongList"></div></main></div><div id="mapView" class="layout hidden"><aside class="side guide-nav"><h3>复习目录</h3><div id="guideChapterList"></div></aside><main class="panel" id="guideScroll" tabindex="-1"><div id="guideOverview"><h1 class="section-title">全书知识地图</h1><p class="muted">从费用发生到成本信息反馈，理解每章在核算链条中的位置。</p><div class="map"><div class="mapstep"><span class="dot"></span><b>第1—2章｜界定与分类</b><span class="muted">成本是什么、如何划分和归集</span></div><div class="maparrow">↓</div><div class="mapstep"><span class="dot"></span><b>第3章｜费用归集与分配</b><span class="muted">谁耗用、谁受益、按什么标准分配</span></div><div class="maparrow">↓</div><div class="mapstep"><span class="dot"></span><b>第5—7章｜确定成本计算方法</b><span class="muted">按品种、批别、步骤，或结合定额/分类方法</span></div><div class="maparrow">↓</div><div class="mapstep"><span class="dot"></span><b>第4章｜完工与在产品分配</b><span class="muted">期末生产费用如何划分</span></div><div class="maparrow">↓</div><div class="mapstep"><span class="dot"></span><b>第9章｜成本报表与分析</b><span class="muted">将核算结果转化为管理信息</span></div><div class="mapstep"><span class="dot" style="background:#9b9a79"></span><b>第8章｜成本会计前沿</b><span class="muted">作业成本法、环境成本（了解）</span></div></div><h3>各章作用</h3><div class="grid2" id="mapTiles"></div><p class="footer">说明：流程图为学习辅助归纳，不是教师PPT原图。点击章节查看完整复习指导、概念辨析与主动回忆清单。</p></div><div id="guideDetail" class="hidden"></div></main></div></div><div id="toast" class="toast"></div>
+<script src="chapter-guides.js"></script>
+<script src="chapter-maps.js"></script>
+<script>
+const CHAPTERS=['第一章','第二章','第三章','第四章','第五章','第六章','第七章','第八章','第九章'];
+const DESCS=['成本内涵、职能与对象','核算要求、费用分类和账户','材料、人工、辅助生产与制造费用','在产品数量及期末费用分配','生产特点与成本计算方法选择','品种法、分批法、分步法','分类法、定额法及联副产品','作业成本法与环境成本（了解）','成本报表、分析方法与连环替代'];
+let bank=[],state={answered:{},wrong:[],lastSession:[],lastIndex:0,chapterProgress:{},history:[]},session=[],idx=0,submitted=false,selected=[],filters={chapter:"all",type:"all",topic:"all"},sessionMode="ordered",hasSession=false,guideSelection="overview",guideProgress={};
+const $=id=>document.getElementById(id);const typeNames={boolean:'判断题',single:'单项选择',multiple:'多项选择'};
+const STATE_KEY='costReviewStateV2';
+let weights={};
+async function init(){try{const r=await fetch('question-bank.json?v=2');const data=await r.json();bank=data.questions;weights=Object.fromEntries(data.chapter_weights.map(x=>[x.chapter,x]));}catch(e){$('questionArea').innerHTML='<p>题库文件未能加载。请将 index.html 与 question-bank.json 放在同一文件夹内，并通过本地服务器或支持文件访问的浏览器打开。</p>';return}loadState();loadGuideProgress();initFilters();renderHome();renderMap();bind();}
+function loadState(){try{const s=JSON.parse(localStorage.getItem(STATE_KEY)||'{}');state={...state,...s};const ids=new Set(bank.map(q=>q.id));state.answered=Object.fromEntries(Object.entries(state.answered||{}).filter(([id])=>ids.has(id)));state.wrong=(state.wrong||[]).filter(id=>ids.has(id));state.lastSession=(state.lastSession||[]).filter(id=>ids.has(id));const old=JSON.parse(localStorage.getItem('costReviewState')||'{}');const n=Object.keys(old.answered||{}).length;if(n){$('legacyNote').classList.remove('hidden');$('legacyNote').textContent='旧版 '+n+' 道答题记录仍保留在浏览器中；新版考点和题号已重构，进度独立统计。';}}catch(e){}}
+function save(){localStorage.setItem(STATE_KEY,JSON.stringify(state));renderHome()}
+function toast(s){$('toast').textContent=s;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1700)}
+function initFilters(){
+  $('topicFilter').innerHTML='<option value="all">全部知识点</option>'+[...new Set(bank.map(q=>q.topic))].map(t=>`<option value="${t}">${t}</option>`).join('');
+  $('practiceChapterList').innerHTML=['all',...CHAPTERS].map(c=>`<button class="chapter" data-ch="${c}">${c==='all'?'全部章节':c}</button>`).join('');
+  $('practiceChapterList').querySelectorAll('.chapter').forEach(b=>b.onclick=()=>{
+    if(filters.chapter===b.dataset.ch&&hasSession&&sessionMode==='ordered')return;
+    filters.chapter=b.dataset.ch;filters.topic='all';applyFilters();
+  });
+  syncFilters();
+}
+function renderChapters(){
+  $('chapterList').innerHTML=CHAPTERS.map(c=>`<button class="chapter" data-ch="${c}">${c}</button>`).join('')+'<button class="chapter" id="homeCalc">计算题专题</button>';
+  $('chapterList').querySelectorAll('[data-ch]').forEach(b=>b.onclick=()=>startChapter(b.dataset.ch));$('homeCalc').onclick=()=>openGuide('calc');
+  $('chapterTiles').innerHTML=CHAPTERS.map((c,i)=>{let total=bank.filter(q=>q.chapter===c).length,done=bank.filter(q=>q.chapter===c&&state.answered[q.id]).length;return `<div class="tile"><div class="row space"><h4>${c}</h4><span class="small muted">${done}/${total}</span></div><div class="small muted">${DESCS[i]}</div><p class="priority ${weights[c]?.priority==='重点强化'?'priority-high':''}">${weights[c]?.priority||''} · ${total} 道</p><div class="bar"><i style="width:${total?done/total*100:0}%"></i></div><div class="guide-buttons"><button class="btn" data-guide="${i}">复习指导</button><button class="btn" data-start="${c}">章节练习</button></div></div>`}).join('');
+  $('chapterTiles').querySelectorAll('[data-start]').forEach(b=>b.onclick=()=>startChapter(b.dataset.start));$('chapterTiles').querySelectorAll('[data-guide]').forEach(b=>b.onclick=()=>openGuide(Number(b.dataset.guide)));
+}
+function renderHome(){let done=Object.keys(state.answered).length,correct=Object.values(state.answered).filter(x=>x.correct).length;let wrong=state.wrong.length;$('doneCount').textContent=done;$('accuracy').textContent=done?Math.round(correct/done*100)+'%':'—';$('wrongCount').textContent=wrong;$('overallBar').style.width=Math.min(100,done/bank.length*100)+'%';$('overallText').textContent=`已完成 ${done}/${bank.length} 道题 · 当前题库 ${bank.length} 道`;let weak={};state.wrong.forEach(id=>{let q=bank.find(x=>x.id===id);if(q)weak[q.topic]=(weak[q.topic]||0)+1});let top=Object.entries(weak).sort((a,b)=>b[1]-a[1]).slice(0,4);$('weakTopics').textContent=top.length?'待复习薄弱知识点：'+top.map(x=>x[0]+'（'+x[1]+'题）').join('、'):'目前没有待复习薄弱知识点';renderChapters();}
+function escapeGuide(v){return String(v).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+function mapPriority(value){
+ return value?`<span class="km-priority" data-priority="${escapeGuide(value)}">${escapeGuide(value)}</span>`:'';
+}
+function chapterMapNode(node){
+ const kind=node.priority==='重点'?' km-key':node.priority==='了解'?' km-low':'';
+ return `<article class="km-node${kind}"><div class="km-node-head"><h5>${escapeGuide(node.title)}</h5>${mapPriority(node.priority)}</div>
+ <p class="km-question">${escapeGuide(node.q)}</p>
+ ${node.points?.length?`<ul class="km-points">${node.points.map(t=>`<li>${escapeGuide(t)}</li>`).join('')}</ul>`:''}
+ ${node.sub?.length?`<div class="km-subgrid">${node.sub.map(t=>`<div class="km-subnode${t.priority==='重点'?' km-key':''}"><h6>${escapeGuide(t.title)}${mapPriority(t.priority)}</h6><p>${escapeGuide(t.text)}</p></div>`).join('')}</div>`:''}</article>`;
+}
+function renderChapterMap(key){
+ const m=CHAPTER_MAPS[key];if(!m)return '';
+ return `<figure class="chapter-map" aria-labelledby="chapter-map-title">
+ <div class="km-header"><h3 id="chapter-map-title">${escapeGuide(m.title)}</h3><div class="km-legend">${mapPriority('重点')} 教师强调 ${mapPriority('了解')} 低优先级</div></div>
+ <div class="km-root"><h4>${escapeGuide(m.root.title)}</h4><p>${escapeGuide(m.root.text)}</p></div>
+ ${m.stages.map(stage=>`<div class="km-stage"><div class="km-relation"><span>${escapeGuide(stage.link)}</span></div><div class="km-grid" data-cols="${stage.nodes.length}" style="--km-cols:${stage.nodes.length}">${stage.nodes.map(chapterMapNode).join('')}</div></div>`).join('')}
+ <div class="km-relation"><span>核算结果与下一环节</span></div><div class="km-result">${escapeGuide(m.result)}</div>
+ <figcaption class="km-source">来源：${escapeGuide(m.source)}。箭头为学习结构和核算关系的归纳；重点标记依据老师期末指导。</figcaption></figure>`;
+}
+function loadGuideProgress(){try{guideProgress=JSON.parse(localStorage.getItem('costReviewGuideProgress')||'{}')||{}}catch(e){guideProgress={}}}
+function guideDone(i){return CHAPTER_GUIDES[i].checks.filter((_,j)=>guideProgress[i+'-'+j]).length}
+function renderGuideNav(){
+  $('guideChapterList').innerHTML='<button class="chapter" data-guide-key="overview">全书知识地图</button>'+CHAPTERS.map((c,i)=>`<button class="chapter" data-guide-key="${i}">${c} <span class="small muted">${guideDone(i)}/${CHAPTER_GUIDES[i].checks.length}</span></button>`).join('')+'<button class="chapter calc-link" data-guide-key="calc">计算题专题</button>';
+  $('guideChapterList').querySelectorAll('[data-guide-key]').forEach(b=>{
+    let key=b.dataset.guideKey;b.classList.toggle('active',key===String(guideSelection));b.setAttribute('aria-current',key===String(guideSelection)?'page':'false');
+    b.onclick=()=>openGuide(key==='overview'||key==='calc'?key:Number(key));
+  })
+}
+function renderMap(){
+  renderGuideNav();
+  $('mapTiles').innerHTML=CHAPTERS.map((c,i)=>`<button class="guide-tile" data-map-guide="${i}"><h4>${c}｜${escapeGuide(CHAPTER_GUIDES[i].title)}</h4><p>${DESCS[i]}</p></button>`).join('')+'<button class="guide-tile" data-map-guide="calc"><h4>计算题专题</h4><p>跨章节归类；待补充主观题资料</p></button>';
+  $('mapTiles').querySelectorAll('[data-map-guide]').forEach(b=>b.onclick=()=>openGuide(b.dataset.mapGuide==='calc'?'calc':Number(b.dataset.mapGuide)));
+}
+function reviewMatrix(m){
+ return `<div class="guide-matrix"><h3>${escapeGuide(m.title)}</h3><div class="guide-table-wrap"><table class="guide-table"><thead><tr>${m.headers.map(t=>`<th scope="col">${escapeGuide(t)}</th>`).join('')}</tr></thead><tbody>${m.rows.map(row=>`<tr>${row.map((t,i)=>`<td data-label="${escapeGuide(m.headers[i])}">${escapeGuide(t)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="guide-source">来源：${escapeGuide(m.ref)}</p></div>`
+}
+function updateGuideCheck(i){
+ let n=guideDone(i),total=CHAPTER_GUIDES[i].checks.length;$('recallCount').textContent=`已自评掌握 ${n} / ${total} 项`;$('recallBar').style.width=(n/total*100)+'%';
+ // Update only the displayed counts; do not recreate the checkbox controls.
+ renderGuideNav();
+}
+function openGuide(key){
+ guideSelection=key;
+ $('guideOverview').classList.toggle('hidden',key!=='overview');
+ $('guideDetail').classList.toggle('hidden',key==='overview');
+ if(key==='overview'){renderMap()}
+ else if(key==='calc'){
+  $('guideDetail').innerHTML=`<p class="guide-kicker">独立复习专题</p><h1 class="guide-title">计算题</h1><p class="guide-intro">按计算方法和题型归类，而非分散在九章中。这里保留独立入口，等教材主观题、教师例题等资料上传后再整理具体题目与解题流程。</p><div class="exam-note"><h3>教师期末复习指导</h3><ul><li>计算题 5 道，每道 12 分，共 60 分。</li><li>写清计算过程并保证结果准确；通常不要求画分配表，可能要求基本生产成本明细账。</li><li>标准成本法和作业成本法不考计算大题。</li></ul><p class="guide-source">来源：2026-12-23 期末复习指导与课堂转写</p></div><section class="guide-section"><h2>待按专题整理的计算范围</h2><ul class="calculation-topics"><li>辅助生产费用分配（五种方法）</li><li>制造费用分配（年度计划分配率法）</li><li>废品损失净额及分录</li><li>完工产品与在产品费用分配</li><li>简化分批法</li><li>逐步结转与平行结转分步法</li><li>定额法及差异核算</li><li>成本报表分析与连环替代法</li></ul><p class="guide-intro">暂不提供自编计算题或虚构答案。完整计算大题暂不自编；新版选择与判断题已包含轻量计算和公式逻辑。</p></section>`;
+ }else{
+  let g=CHAPTER_GUIDES[key],n=guideDone(key);
+  $('guideDetail').innerHTML=`<p class="guide-kicker">${CHAPTERS[key]}</p><h1 class="guide-title">${escapeGuide(g.title)}</h1><p class="guide-intro"><b>本章作用：</b>${escapeGuide(g.position)}</p>
+  <div class="exam-note"><h3>教师期末复习指导</h3><ul>${g.emphasis.map(t=>`<li>${escapeGuide(t)}</li>`).join('')}</ul><p class="guide-source">来源：2026-12-23《期末复习重点》及课堂录音转写；不代表其他课件知识不会考。</p></div>
+  <div class="row"><button class="btn primary" id="guidePractice">练习本章题目（${bank.filter(q=>q.chapter===CHAPTERS[key]).length} 道）</button><button class="btn" id="guideMapBack">返回全书地图</button></div>
+  <nav class="guide-jump" aria-label="本章内容"><a href="#guideDiagram">知识图解</a><a href="#guideConcepts">核心知识</a><a href="#guideCompare">重点辨析</a><a href="#guideRecall">主动回忆</a></nav>
+  <section class="guide-section" id="guideDiagram"><h2>知识图解</h2>${renderChapterMap(key)}<h3 class="guide-local-title">关键流程图</h3><div class="guide-diagrams">${g.diagrams.map(d=>`<figure class="guide-diagram"><h3>${escapeGuide(d.title)}</h3><img src="${d.src}" alt="${escapeGuide(d.title)}" loading="lazy"><figcaption>来源：${escapeGuide(d.ref)}</figcaption></figure>`).join('')}</div></section>
+  <section class="guide-section" id="guideConcepts"><h2>核心知识与方法</h2>${g.sections.map(b=>`<article class="guide-block"><h3>${escapeGuide(b.title)}</h3><p>${escapeGuide(b.body)}</p><div class="guide-source">来源：${escapeGuide(b.ref)}</div></article>`).join('')}</section>
+  <section class="guide-section" id="guideCompare"><h2>重点辨析与适用条件</h2>${g.tables.map(reviewMatrix).join('')}</section>
+  <section class="guide-section" id="guideRecall"><h2>主动回忆清单</h2><p id="recallCount" class="small muted" aria-live="polite">已自评掌握 ${n} / ${g.checks.length} 项</p><div class="progress"><i id="recallBar" style="width:${n/g.checks.length*100}%"></i></div><p class="guide-intro">试着脱离资料复述，能独立解释后再勾选。</p>${g.checks.map((t,j)=>`<label class="recall-check"><input type="checkbox" data-recall="${j}" ${guideProgress[key+'-'+j]?'checked':''}><span>${escapeGuide(t)}</span></label>`).join('')}<div class="guide-buttons"><button class="btn primary" id="guidePracticeBottom">练习本章题目</button>${key>0?'<button class="btn" id="guidePrev">上一章</button>':''}${key<8?'<button class="btn" id="guideNext">下一章</button>':'<button class="btn" id="guideCalc">计算题专题</button>'}</div></section>
+  <p class="guide-source guide-foot">资料说明：页码均指上传的教师PPT幻灯片顺序；未另行标章的“PPT”指本章。结构图、情境、方法优缺点辅助归纳，不作为老师明确押题。${g.notes?' '+escapeGuide(g.notes):''}</p>`;
+  $('guidePractice').onclick=$('guidePracticeBottom').onclick=()=>startChapter(CHAPTERS[key]);
+  $('guideMapBack').onclick=()=>openGuide('overview');
+  if($('guidePrev'))$('guidePrev').onclick=()=>openGuide(key-1);
+  if($('guideNext'))$('guideNext').onclick=()=>openGuide(key+1);
+  if($('guideCalc'))$('guideCalc').onclick=()=>openGuide('calc');
+  $('guideDetail').querySelectorAll('[data-recall]').forEach(c=>c.onchange=()=>{
+   const id=key+'-'+c.dataset.recall;if(c.checked)guideProgress[id]=true;else delete guideProgress[id];
+   try{localStorage.setItem('costReviewGuideProgress',JSON.stringify(guideProgress))}catch(e){toast('浏览器无法保存复习勾选')}
+   updateGuideCheck(key);
+  });
+ }
+ renderGuideNav();view('map');window.scrollTo({top:0,behavior:'auto'});
+}
+function view(v){['home','practice','wrong','map'].forEach(x=>{$(x+'View').classList.toggle('hidden',x!==v)});document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.view===v));if(v==='wrong')renderWrong()}
+function matchingQuestions(){return bank.filter(q=>(filters.chapter==='all'||q.chapter===filters.chapter)&&(filters.type==='all'||q.type===filters.type)&&(filters.topic==='all'||q.topic===filters.topic))}
+function scopeLabel(){return [filters.chapter==='all'?'全部章节':filters.chapter,filters.type==='all'?'全部题型':typeNames[filters.type],filters.topic==='all'?'全部知识点':filters.topic].join(' · ')}
+function syncFilters(){
+  const topics=[...new Set(bank.filter(q=>(filters.chapter==='all'||q.chapter===filters.chapter)&&(filters.type==='all'||q.type===filters.type)).map(q=>q.topic))];
+  $('topicFilter').innerHTML='<option value="all">全部知识点</option>'+topics.map(t=>`<option value="${escapeGuide(t)}">${escapeGuide(t)}</option>`).join('');
+  if(filters.topic!=='all'&&!topics.includes(filters.topic))filters.topic='all';
+  $('typeFilter').value=filters.type;$('topicFilter').value=filters.topic;
+  $('practiceChapterList').querySelectorAll('.chapter').forEach(b=>{let active=b.dataset.ch===filters.chapter;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
+  let n=matchingQuestions().length;
+  $('matchCount').textContent=`匹配 ${n} 道题`;
+  $('filterHint').textContent=sessionMode==='wrong'?'正在复习错题；更改筛选将开始新练习':'更改条件后自动更新题目';
+  $('applyFilters').disabled=!n;$('randomMode').disabled=!n;
+  $('practiceScope').textContent=sessionMode==='wrong'?`错题专项 · ${session.length} 道题`:`${scopeLabel()} · ${sessionMode==='random'?'随机抽取 '+session.length+' 题':'匹配 '+n+' 题'}`;
+}
+function buildSession(arr,mode='ordered'){
+  session=arr;idx=0;submitted=false;selected=[];sessionMode=mode;hasSession=true;
+  if(arr.length){state.lastSession=arr.map(q=>q.id);state.lastIndex=0;state.lastFilters={...filters};state.lastMode=mode;save()}
+  syncFilters();view('practice');renderQuestion();
+}
+function applyFilters(){buildSession(matchingQuestions())}
+function resetFilters(){filters={chapter:'all',type:'all',topic:'all'}}
+function startChapter(ch){resetFilters();filters.chapter=ch;applyFilters()}
+function startRandom(fromHome=false){
+  if(fromHome)resetFilters();
+  let arr=matchingQuestions();
+  for(let i=arr.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]}
+  buildSession(arr.slice(0,20),'random');
+}
+function startAll(){resetFilters();applyFilters()}
+function resumeSession(){
+  let arr=(state.lastSession||[]).map(id=>bank.find(q=>q.id===id)).filter(Boolean);
+  if(!arr.length)return false;
+  resetFilters();
+  if(state.lastFilters){
+    let f=state.lastFilters;
+    if(CHAPTERS.includes(f.chapter))filters.chapter=f.chapter;
+    if(typeNames[f.type])filters.type=f.type;
+    if(bank.some(q=>q.topic===f.topic))filters.topic=f.topic;
+  }else if(arr.every(q=>q.chapter===arr[0].chapter)){filters.chapter=arr[0].chapter}
+  session=arr;idx=Math.min(state.lastIndex||0,arr.length);sessionMode=state.lastMode||'ordered';hasSession=true;
+  syncFilters();view('practice');renderQuestion();return true;
+}
+function startWrong(arr){resetFilters();buildSession(arr,'wrong')}
+function renderQuestion(){
+ if(!session.length){$('questionMeta').textContent=sessionMode==='wrong'?'暂无错题':'0 道匹配题目';$('questionType').textContent='无题目';$('sessionBar').style.width='0%';$('questionArea').innerHTML=sessionMode==='wrong'?'<h2 class="qtitle">目前没有待复习错题</h2><p class="muted">可以继续按章节或题型练习。</p>':'<h2 class="qtitle">当前筛选下没有题目</h2><p class="muted">请放宽章节、题型或知识点条件。</p>';$('questionActions').innerHTML='<button class="btn" id="emptyReset">查看全部题目</button>';$('emptyReset').onclick=startAll;return}
+ if(idx>=session.length){finish();return}
+ const q=session[idx];submitted=false;selected=[];
+ $('questionMeta').textContent=`第 ${idx+1} / ${session.length} 题 · ${q.chapter} · ${q.topic}`;
+ $('questionType').textContent=typeNames[q.type];$('sessionBar').style.width=(idx/session.length*100)+'%';
+ $('questionArea').innerHTML=`<h2 class="qtitle">${escapeGuide(q.stem)}</h2>${q.type==='multiple'?'<p class="small muted">可选择多个选项，全部选对才算正确。</p>':''}<div class="options" id="opts">${q.options.map((o,i)=>`<button class="option" data-opt="${i}" aria-pressed="false"><span class="letter">${String.fromCharCode(65+i)}</span><span>${escapeGuide(o)}</span></button>`).join('')}</div>`;
+ $('questionActions').innerHTML='<button class="btn primary" id="submitAnswer">提交答案</button><button class="btn" id="skipAnswer">跳过</button>';
+ $('opts').querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>{if(submitted)return;const n=+b.dataset.opt;selected=q.type==='multiple'?(selected.includes(n)?selected.filter(i=>i!==n):[...selected,n]):[n];updateSelected()});
+ $('submitAnswer').onclick=()=>submit(q);$('skipAnswer').onclick=()=>{idx++;state.lastSession=session.map(x=>x.id);state.lastIndex=idx;state.lastFilters={...filters};state.lastMode=sessionMode;save();renderQuestion()};
+}
+function updateSelected(){$('opts')?.querySelectorAll('[data-opt]').forEach(b=>{const active=selected.includes(+b.dataset.opt);b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active))})}
+function submit(q){
+ if(submitted)return;
+ if(!selected.length){toast('请先选择答案');return}
+ const a=Array.isArray(q.answer)?q.answer:[q.answer];const correct=a.length===selected.length&&a.every(v=>selected.includes(v));
+ submitted=true;state.lastSession=session.map(x=>x.id);state.lastIndex=idx+1;state.lastFilters={...filters};state.lastMode=sessionMode;state.answered[q.id]={correct,at:Date.now()};
+ if(!correct&&!state.wrong.includes(q.id))state.wrong.push(q.id);if(correct)state.wrong=state.wrong.filter(x=>x!==q.id);state.history.push({id:q.id,correct,at:Date.now()});save();
+ $('opts').querySelectorAll('[data-opt]').forEach(b=>{const n=+b.dataset.opt;b.disabled=true;if(a.includes(n))b.classList.add('correct');else if(selected.includes(n))b.classList.add('wrong')});
+ const letters=a.map(n=>String.fromCharCode(65+n)).join('、');
+ const reviews=q.options.map((o,n)=>{const valid=a.includes(n),chosen=selected.includes(n);const status=valid?(chosen?'正确 · 已选':'正确 · 未选'):(chosen?'错误 · 误选':'错误 · 未选');
+ return `<li class="option-review ${valid?'valid':'invalid'}"><div class="row space"><b>${String.fromCharCode(65+n)}. ${escapeGuide(o)}</b><span class="option-status">${status}</span></div><p>${escapeGuide(q.option_explanations[n])}</p></li>`;}).join('');
+ const fb=`<div class="feedback ${correct?'':'bad'}" role="status" aria-live="polite"><h4>${correct?'回答正确':'需要再看一下'}</h4><p><b>正确答案：</b>${letters} · ${a.map(n=>escapeGuide(q.options[n])).join('；')}</p><p><b>解题思路：</b>${escapeGuide(q.explanation)}</p><p><b>考查目标：</b>${escapeGuide(q.goal)}</p><h4 class="analysis-title">逐项解析</h4><ul class="option-reviews">${reviews}</ul><p class="small muted">来源：${escapeGuide(q.source)}</p></div>`;
+ $('questionArea').insertAdjacentHTML('beforeend',fb);$('questionActions').innerHTML=`<button class="btn primary" id="nextAnswer">${idx===session.length-1?'完成本组':'下一题'}</button><button class="btn" id="againAnswer">重新作答</button>`;
+ $('nextAnswer').onclick=()=>{idx++;renderQuestion()};$('againAnswer').onclick=()=>renderQuestion();
+}
+function finish(){$('questionMeta').textContent='本组练习完成';$('questionType').textContent='完成';$('sessionBar').style.width='100%';let answered=session.filter(q=>state.answered[q.id]);let c=answered.filter(x=>state.answered[x.id].correct).length;$('questionArea').innerHTML=`<h2 class="qtitle">本组练习完成</h2><p>本组 ${session.length} 题，已作答记录中正确 ${c} 题。</p><p class="muted">错题已自动加入错题本。建议针对错误知识点回到章节练习。</p>`;$('questionActions').innerHTML='<button class="btn primary" id="toHome">返回总览</button><button class="btn" id="toWrong">查看错题</button>';$('toHome').onclick=()=>view('home');$('toWrong').onclick=()=>view('wrong');state.lastSession=session.map(q=>q.id);state.lastIndex=idx;save()}
+function renderWrong(){let ids=state.wrong; if(!ids.length){$('wrongList').innerHTML='<p class="muted">目前没有待复习错题。</p>';return}$('wrongList').innerHTML=ids.map(id=>{let q=bank.find(x=>x.id===id);return `<div class="tile" style="margin-top:10px"><div class="row space"><b>${q.chapter} · ${q.topic}</b><span class="tag">${typeNames[q.type]}</span></div><p>${q.stem}</p><button class="btn" data-wrong="${id}">单独复习</button></div>`}).join('');document.querySelectorAll('[data-wrong]').forEach(b=>b.onclick=()=>startWrong([bank.find(q=>q.id===b.dataset.wrong)].filter(Boolean)))}
+function bind(){
+  document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+    if(b.dataset.view==='practice'&&!hasSession){if(!resumeSession())startAll()}else view(b.dataset.view)
+  });
+  $('startRandom').onclick=()=>startRandom(true);$('startAll').onclick=startAll;
+  $('resumeBtn').onclick=()=>{if(!resumeSession())toast('还没有上次练习记录')};
+  $('typeFilter').onchange=()=>{filters.type=$('typeFilter').value;filters.topic='all';applyFilters()};
+  $('topicFilter').onchange=()=>{filters.topic=$('topicFilter').value;applyFilters()};
+  $('applyFilters').onclick=applyFilters;$('randomMode').onclick=()=>startRandom();$('clearFilters').onclick=startAll;
+  $('practiceWrong').onclick=()=>startWrong(state.wrong.map(id=>bank.find(q=>q.id===id)).filter(Boolean));
+  $('resetBtn').onclick=()=>{if(confirm('确定清空本浏览器中的新版答题记录、错题和复习清单勾选吗？（保留旧版题库记录）此操作不可撤销。')){
+    localStorage.removeItem(STATE_KEY);localStorage.removeItem('costReviewGuideProgress');guideProgress={};guideSelection='overview';$('guideDetail').classList.add('hidden');$('guideOverview').classList.remove('hidden');renderMap();state={answered:{},wrong:[],lastSession:[],lastIndex:0,chapterProgress:{},history:[]};session=[];idx=0;hasSession=false;submitted=false;selected=[];sessionMode='ordered';resetFilters();syncFilters();renderHome();renderWrong();$('questionActions').innerHTML='';view('home');toast('本地学习记录已清空')
+  }};
+}
+
+init();
+</script></body></html>
