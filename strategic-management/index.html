@@ -156,7 +156,7 @@ function renderExam(){
  ];
  $("#main").innerHTML='<div class="panel"><div class="toolbar"><div><h1 class="view-title">模拟考试</h1><p class="view-desc" style="margin:4px 0 0">按真实分值结构 · '+"全书随机组卷"+'</p></div><span class="tag orange">100分</span></div>'+(examSubmitted?'<div class="exam-results"><b>客观题得分：'+examScore()+' / 20</b><p class="small">主观题请对照参考要点自评。完成后可以重新组卷。</p></div>':'<div class="progress"><i style="width:'+Math.round(Object.keys(exam.answers).length/11*100)+'%"></i></div>')+sections.map(s=>'<section class="exam-section"><div class="exam-section-head"><b>'+s.title+'</b><span class="small muted">'+s.score+'</span></div><div class="exam-section-body">'+s.items+'</div></section>').join("")+'<div class="actions">'+(examSubmitted?'<button class="btn primary" id="newExam">重新组卷</button>':'<button class="btn primary" id="submitExam">交卷并核对客观题</button><button class="btn ghost" id="saveExam">保存当前进度</button>')+'</div></div>';
  $$("[data-exam]").forEach(t=>t.oninput=()=>{exam.answers[t.dataset.exam]=t.value;save()});
- $$("[data-exam-opt]").forEach(b=>b.onclick=()=>{if(examSubmitted)return;exam.selected[b.dataset.examOpt]=+b.dataset.val;renderExam()});
+ $("[data-exam-opt]").forEach(b=>b.onclick=()=>{if(examSubmitted)return;exam.selected[b.dataset.examOpt]=+b.dataset.val;save();renderExam()});
  $("#submitExam")?.addEventListener("click",()=>{examSubmitted=true;state.examSubmitted=true;state.xp+=10;touchDay();renderExam()});
  $("#saveExam")?.addEventListener("click",()=>{save();toast("本次答题已保存在当前设备")});
  $("#newExam")?.addEventListener("click",()=>{exam=null;state.examDraft=null;state.examSubmitted=false;buildExam()});
