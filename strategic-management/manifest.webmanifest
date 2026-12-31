@@ -1,0 +1,20 @@
+{
+  "name": "战略管理 · 互动复习",
+  "short_name": "战略复习",
+  "description": "战略管理第1—10章互动复习工具",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f5ef",
+  "theme_color": "#477361",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
