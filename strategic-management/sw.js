@@ -1,5 +1,23 @@
-const CACHE="strategy-review-v1";
-const ASSETS=["./","./index.html","./bank.js","./manifest.webmanifest","./icon.svg"];
-self.addEventListener("install",event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()))});
-self.addEventListener("activate",event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()))});
-self.addEventListener("fetch",event=>{if(event.request.method!=="GET")return;const url=new URL(event.request.url);if(url.origin!==self.location.origin)return;event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request).then(response=>{if(response.ok&&url.pathname.indexOf("/strategic-management/")!==-1){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy))}return response}).catch(()=>caches.match("./index.html"))))});
+const VERSION='strategy-review-v3-1';
+const ROOT=new URL('./',self.location.href).href;
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+ const cache=await caches.open(VERSION);
+ const res=await fetch(new URL('index.html',ROOT),{cache:'reload'});
+ if(!res.ok||!(await res.clone().text()).includes('strategy-study-v3'))throw Error('Waiting for updated index');
+ await cache.put(ROOT,res);await self.skipWaiting()
+})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+ for(const k of await caches.keys())if(k.startsWith('strategy-review-v')&&k!==VERSION)await caches.delete(k);
+ await self.clients.claim()
+})()));
+self.addEventListener('fetch',e=>{
+ const u=new URL(e.request.url);u.search='';u.hash='';
+ if(e.request.method!=='GET'||![ROOT,ROOT+'index.html'].includes(u.href))return;
+ e.respondWith((async()=>{
+ const cache=await caches.open(VERSION);
+ try{const res=await fetch(e.request,{cache:'no-cache'});
+ if(res.ok&&(await res.clone().text()).includes('strategy-study-v3')){await cache.put(ROOT,res.clone());return res}
+ return (await cache.match(ROOT))||res
+ }catch{return (await cache.match(ROOT))||Response.error()}
+ })())
+});
